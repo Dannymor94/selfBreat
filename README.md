@@ -24,6 +24,7 @@
 | [STATUS.md](STATUS.md) | Фактическое состояние и ближайший шаг |
 | [ROADMAP.md](ROADMAP.md) | Этапы, критерии завершения и метрики |
 | [PORTFOLIO.md](PORTFOLIO.md) | Кандидаты в кейсы и порядок проверки доказательств |
+| [EVIDENCE.md](EVIDENCE.md) | Проверяемые ссылки, ограничения и сценарии демонстраций |
 | [BACKLOG.md](BACKLOG.md) | Гипотезы и отложенные задачи |
 | [DECISIONS.md](DECISIONS.md) | Журнал решений |
 | [AGENTS.md](AGENTS.md) | Правила работы с проектом |
