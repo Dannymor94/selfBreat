@@ -28,6 +28,7 @@
 | [BACKLOG.md](BACKLOG.md) | Гипотезы и отложенные задачи |
 | [DECISIONS.md](DECISIONS.md) | Журнал решений |
 | [AGENTS.md](AGENTS.md) | Правила работы с проектом |
+| [website/AI-STUDIO-SPEC.md](website/AI-STUDIO-SPEC.md) | ТЗ персонального лендинга для Google AI Studio |
 
 ## Принципы
 
